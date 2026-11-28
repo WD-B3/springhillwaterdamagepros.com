@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://springhillwaterdamagepros.com/sitemap.xml
